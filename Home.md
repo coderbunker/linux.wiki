@@ -75,3 +75,6 @@ Measurement/test
 * make sure that nginx is up, running and listening to port 80
 * from your own host and using your browser, access http://localhost and make sure the above serves the nginx welcome page
 * change the nginx webserver configuration to serve your own index.html file
+* make sure that Postgresql is up
+ * create a database
+ * using port forwarding, access this database using the pgadmin3 GUI from your workstation
