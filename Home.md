@@ -30,7 +30,8 @@ Overall goal:
 
 System administration specific tasks:
 
-* optimize package management for Chinese mirrors
+* optimize for China (packages from Chinese mirrors)
+* security
 * automate setup and installation
 * test different workloads
 * benchmark and tune operating system and each tier
@@ -38,6 +39,12 @@ System administration specific tasks:
  * sysctl settings tweaks
  * service configuration and optimization
  * filesystem / configuration
+* VPN setup
+* services monitoring
+* load monitoring (memory, disk, cpu)
+* log monitoring
+* networking configuration
+* firewall configuration
 
 Measurement/test
 
