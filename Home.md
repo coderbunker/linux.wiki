@@ -67,11 +67,13 @@ Measurement/test
 
 * transactions or queries per second
 
-## tasks
+## Exercises
 
 * setup and install an instance of Ubuntu 14.04 LTS Server with Internet connectivity
+* list all services running
 * update packages source
 * install nginx, postgresql and nodejs
+* list all services running
 * make sure that nginx is up, running and listening to port 80
 * from your own host and using your browser, access http://localhost and make sure the above serves the nginx welcome page
 * change the nginx webserver configuration to serve your own index.html file
