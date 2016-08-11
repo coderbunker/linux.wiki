@@ -74,6 +74,7 @@ Measurement/test
 * update packages source
 * install nginx, postgresql and nodejs
 * list all services running
+* list files installed by nginx using the package manager
 * make sure that nginx is up, running and listening to port 80
 * from your own host and using your browser, access http://localhost and make sure the above serves the nginx welcome page
 * change the nginx webserver configuration to serve your own index.html file
