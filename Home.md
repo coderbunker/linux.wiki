@@ -28,6 +28,8 @@ Overall goal:
  * Application server (NodeJS)
  * database (PostgreSQL)
 
+...also, add data analysis (Jupyter).
+
 System administration specific tasks:
 
 * optimize for China (packages from Chinese mirrors)
