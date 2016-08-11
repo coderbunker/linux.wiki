@@ -42,3 +42,9 @@ System administration specific tasks:
 Measurement/test
 
 * transactions or queries per second
+
+## installation
+
+```
+ apt-get install nginx postgresql nodejs
+```
