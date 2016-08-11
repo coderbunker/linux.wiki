@@ -1,6 +1,10 @@
+# Introduction
+
 Based on:
 
 * https://training.linuxfoundation.org/certification/lfcs
+
+# Environment setup (Virtual Machine)
 
 We've selected Ubuntu 14.04 as our preferred Linux distribution.
 
@@ -15,3 +19,26 @@ vagrant init ubuntu/trusty64
 vagrant up 
 vagrant ssh
 ```
+# Project
+
+Overall goal:
+
+* Setup 3-tier WebApp architecture and optimize:
+ * Webserver: (NGINX)
+ * Application server (NodeJS)
+ * database (PostgreSQL)
+
+System administration specific tasks:
+
+* optimize package management for Chinese mirrors
+* automate setup and installation
+* test different workloads
+* benchmark and tune operating system and each tier
+* depending on simulated load and hardware profile, select:
+ * sysctl settings tweaks
+ * service configuration and optimization
+ * filesystem / configuration
+
+Measurement/test
+
+* transactions or queries per second
