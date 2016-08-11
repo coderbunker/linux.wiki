@@ -6,6 +6,7 @@ Based on:
 
 # Pre-reqs
 
+* Github account
 * Reasonable package management on the host machine: On MacOS X, http://brew.sh
 * Basics: using vim (finish vimtutor) & bash
 
