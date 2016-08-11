@@ -10,6 +10,8 @@ Reasonable package management on the host machine.
 
 On MacOS X, http://brew.sh
 
+Basics: using vim (finish vimtutor) & bash
+
 # Environment setup (Virtual Machine)
 
 We've selected Ubuntu 14.04 as our preferred Linux distribution.
