@@ -113,5 +113,8 @@ $MainMsgQueueFileName mainq
 
 ## Week 4: separating the app into separate machine instances
 
+* use centralized logging for all instances
+
 ## Week 5: automation
 
+* use ansible to automate the installation so far
