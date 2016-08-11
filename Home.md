@@ -6,11 +6,8 @@ Based on:
 
 # Pre-reqs
 
-Reasonable package management on the host machine.
-
-On MacOS X, http://brew.sh
-
-Basics: using vim (finish vimtutor) & bash
+* Reasonable package management on the host machine: On MacOS X, http://brew.sh
+* Basics: using vim (finish vimtutor) & bash
 
 # Environment setup (Virtual Machine)
 
@@ -75,12 +72,12 @@ Measurement/test
 * setup and install an instance of Ubuntu 14.04 LTS Server with Internet connectivity
 * list all services running
 * update packages source
-* install nginx, postgresql and nodejs
+* install webserver, database server and application server (nginx, postgresql and nodejs)
 * list all services running
 * list files installed by nginx using the package manager
-* make sure that nginx is up, running and listening to port 80
+* make sure that the webserver is up, running and listening to port 80
 * from your own host and using your browser, access http://localhost and make sure the above serves the nginx welcome page
-* change the nginx webserver configuration to serve your own index.html file
-* make sure that Postgresql is up
+* change the webserver configuration to serve your own index.html file from your home directory
+* make sure that the database server is up
  * create a database
- * using port forwarding, access this database using the pgadmin3 GUI from your workstation
+ * using port forwarding, access this database using the DB GUI from your workstation
