@@ -67,8 +67,9 @@ Measurement/test
 
 * transactions or queries per second
 
-## installation
+## tasks
 
-```
- apt-get install nginx postgresql nodejs
-```
+* install nginx, postgresql and nodejs
+* make sure that nginx is up, running and listening to port 80
+* from your own host and using your browser, access http://localhost and make sure the above serves the nginx welcome page
+* change the nginx webserver configuration to serve your own index.html file
