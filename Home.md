@@ -17,6 +17,13 @@ We've selected Ubuntu 14.04 as our preferred Linux distribution.
 We use vagrant to create VM:
 
 * Install vagrant (https://www.vagrantup.com/docs/installation/)
+
+```
+$ brew cask install virtualbox
+$ brew cask install vagrant
+$ brew cask install vagrant-manager
+```
+
 * ```vagrant box add ubuntu/trusty64``` (this installs the image for Ubuntu 14.04)
 * in a new directory:
 
