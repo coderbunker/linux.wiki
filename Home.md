@@ -4,6 +4,12 @@ Based on:
 
 * https://training.linuxfoundation.org/certification/lfcs
 
+# Pre-reqs
+
+Reasonable package management on the host machine.
+
+On MacOS X, http://brew.sh
+
 # Environment setup (Virtual Machine)
 
 We've selected Ubuntu 14.04 as our preferred Linux distribution.
