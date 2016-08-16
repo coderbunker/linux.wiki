@@ -106,10 +106,13 @@ $MainMsgQueueFileName mainq
 
 ## Week 3: installing the app server
 
+We'll install and run: https://github.com/coderbunker/logsws
+
 * install vm nodejs
-* create appserver user
-* add code
-* configure nginx to point to appserver
+* create appserver user (can test with vagrant at first)
+* checkout code (/vagrant/logsws, which is mapped to the directory containing your vagrant file)
+* configure nginx to point to appserver (make sure nginx is configured to proxy Websocket connections!)
+* test from a browser that you can connect to the ap
 
 ## Week 4: separating the app into separate machine instances
 
