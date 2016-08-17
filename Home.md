@@ -4,6 +4,10 @@ Based on:
 
 * https://training.linuxfoundation.org/certification/lfcs
 
+Course outline:
+
+* https://training.linuxfoundation.org/linux-courses/course-outline/6
+
 # Pre-reqs
 
 * Github account
@@ -21,9 +25,9 @@ We recommend vagrant to create VM:
 On MacOS X:
 
 ```
-$ brew cask install virtualbox
-$ brew cask install vagrant
-$ brew cask install vagrant-manager
+brew cask install virtualbox
+brew cask install vagrant
+brew cask install vagrant-manager
 ```
 
 * ```vagrant box add ubuntu/trusty64``` (this installs the image for Ubuntu 14.04)
