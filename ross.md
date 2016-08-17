@@ -1,6 +1,25 @@
 Notes - 
 
-list all open internet files, TCP is "conversation" UDP sends message but does not check if received:
+Background stuff for noobs/people who want a refresher on basic linux knowledge:
+
+[Linux Basic File System](http://www.thegeekstuff.com/2010/09/linux-file-system-structure/?utm_source=tuicool)
+
+Install everything:
+
+    sudo apt-get va
+
+Start VM and become root user:
+
+    cd Users/Ross/linux/server1
+    vagrant up
+    vagrant ssh
+    sudo -s
+
+List files installed by nginx. -L option specifies package names.
+
+    dpkg -L nginx
+
+list all open internet files. I option specifies internet. Note that only root can see all files:
 
     lsof -i 
 
