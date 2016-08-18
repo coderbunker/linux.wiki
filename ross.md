@@ -1,4 +1,4 @@
-Notes - 
+Notes Week 0 - 
 
 Background stuff for noobs/people who want a refresher on basic linux knowledge:
 
