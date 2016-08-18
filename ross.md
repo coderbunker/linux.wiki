@@ -1,8 +1,9 @@
 Notes Week 0 - 
 
-Background stuff for noobs/people who want a refresher on basic linux knowledge:
+Background stuff for people who want a refresher on basic linux knowledge:
 
 [Linux Basic File System](http://www.thegeekstuff.com/2010/09/linux-file-system-structure/?utm_source=tuicool)
+[Get faster in Bash](http://teohm.com/blog/shortcuts-to-move-faster-in-bash-command-line/)
 
 Install everything:
 
