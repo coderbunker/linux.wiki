@@ -47,3 +47,12 @@ Go into sites-available directory and create a symbolic link to your config file
     ln -s /etc/nginx/sites-available/example.com /etc/nginx/sites-enabled/
     rm /etc/nginx/sites-enabled/default
 
+Notes Week 1 -
+
+GRUB stuff:
+
+-see kernel and GRUB setup
+
+    /boot
+
+To do: -Install multiple vagrant boxes and manage them. Make one just to play with GRUB settings and do other risky things.
