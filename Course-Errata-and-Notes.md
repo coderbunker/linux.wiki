@@ -1,0 +1,28 @@
+## Chapter x.x
+
+There was some confusion because typically runlevel 3 is the default, but in Ubuntu apparently this is 2.
+
+Reference: http://www.debianadmin.com/debian-and-ubuntu-linux-run-levels.html
+
+## Lab 3.1
+
+Getting access to GRUB console at the boot:
+
+* Change GRUB /etc/default/grub config as follows:
+
+```
+GRUB_DEFAULT=0
+GRUB_HIDDEN_TIMEOUT=5
+GRUB_HIDDEN_TIMEOUT_QUIET=false
+GRUB_TIMEOUT=5
+```
+
+* Run VirtualBox GUI to get access to the console
+* Reset VM
+* Press shift or ESC to interrupt
+
+## Chapter 4.6 
+
+chkconfig does not exist anymore in Ubuntu...  install sysv-rc-conf to get equivalent functionality
+
+Reference: http://askubuntu.com/questions/221293/why-is-chkconfig-no-longer-available-in-ubuntu
