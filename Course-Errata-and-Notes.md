@@ -8,7 +8,7 @@ Reference: http://www.debianadmin.com/debian-and-ubuntu-linux-run-levels.html
 
 Getting access to GRUB console at the boot:
 
-* Change GRUB /etc/default/grub config as follows:
+* Change GRUB ```/etc/default/grub``` config as follows:
 
 ```
 GRUB_DEFAULT=0
@@ -17,9 +17,11 @@ GRUB_HIDDEN_TIMEOUT_QUIET=false
 GRUB_TIMEOUT=5
 ```
 
+* Run sudo update-grub
 * Run VirtualBox GUI to get access to the console
 * Reset VM
 * Press shift or ESC to interrupt
+* GRUB menu should be displayed
 
 ## Chapter 4.6 
 
