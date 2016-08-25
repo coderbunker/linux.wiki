@@ -61,3 +61,21 @@ vagrant reload
 ```
 
 should now be able to ping 192.168.33.10 and proceed with the lab.
+
+## Lab 6.2
+
+For fun, once you've changed the pid_max, you can visualize process rollover with:
+
+```
+watch -n 0.1 ps
+```
+
+and try to use all the pid slots with:
+
+```
+while true; do cat & done
+```
+
+...this should lead to ```unable to fork process: Cannot allocate memory```
+
+to recover, ```killall cat```
