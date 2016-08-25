@@ -1,9 +1,3 @@
-## Chapter x.x
-
-There was some confusion because typically runlevel 3 is the default, but in Ubuntu apparently this is 2.
-
-Reference: http://www.debianadmin.com/debian-and-ubuntu-linux-run-levels.html
-
 ## Lab 3.1
 
 Getting access to GRUB console at the boot:
@@ -22,6 +16,12 @@ GRUB_TIMEOUT=5
 * Reset VM
 * Press shift or ESC to interrupt
 * GRUB menu should be displayed
+
+## Chapter 4.1
+
+There was some confusion because typically runlevel 3 is the default, but in Ubuntu apparently this is 2.
+
+Reference: http://www.debianadmin.com/debian-and-ubuntu-linux-run-levels.html
 
 ## Chapter 4.6 
 
