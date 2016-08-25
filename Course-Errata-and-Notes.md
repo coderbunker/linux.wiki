@@ -38,3 +38,8 @@ Most useful here seems to be:
 ```
 service --status-all
 ```
+
+## Chapter 4.14 Lab
+
+* /etc/sysconfig needs to be replaced by /etc/default
+* ```. /etc/default/fake_service``` meaning of the dot is: run this shell script and import the environment variable created in this memory space
