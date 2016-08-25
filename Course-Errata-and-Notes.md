@@ -29,6 +29,8 @@ chkconfig does not exist anymore in Ubuntu...  install sysv-rc-conf to get equiv
 
 Reference: http://askubuntu.com/questions/221293/why-is-chkconfig-no-longer-available-in-ubuntu
 
+(Actually explained later in 4.8)
+
 ## Chapter 4.7.a
 
 Most useful here seems to be:
