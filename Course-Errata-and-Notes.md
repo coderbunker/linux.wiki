@@ -28,3 +28,11 @@ Reference: http://www.debianadmin.com/debian-and-ubuntu-linux-run-levels.html
 chkconfig does not exist anymore in Ubuntu...  install sysv-rc-conf to get equivalent functionality
 
 Reference: http://askubuntu.com/questions/221293/why-is-chkconfig-no-longer-available-in-ubuntu
+
+## Chapter 4.7.a
+
+Most useful here seems to be:
+
+```
+service --status-all
+```
