@@ -43,3 +43,21 @@ service --status-all
 
 * /etc/sysconfig needs to be replaced by /etc/default
 * ```. /etc/default/fake_service``` meaning of the dot is: run this shell script and import the environment variable created in this memory space
+
+## Lab 6.1
+
+By default, in a NAT setup of Vagrant machine, cannot ping the virtual machine.
+
+To get around this, create a hostonly IP by editing Vagrantfile and uncommenting:
+
+```
+config.vm.network "private_network", ip: "192.168.33.10"
+```
+
+Execute:
+
+```
+vagrant reload
+```
+
+should now be able to ping 192.168.33.10 and proceed with the lab.
