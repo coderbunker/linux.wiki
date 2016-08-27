@@ -1,4 +1,4 @@
-Notes Week 0 - 
+#Notes Week 0 - 
 
 Background stuff for people who want a refresher on basic linux knowledge:
 
@@ -79,6 +79,14 @@ add a fake_service that runs on system start up
 
 ![](http://jplindquist.com/wp-content/uploads/2013/03/linux-filesystem.png)
 
-link to description of differnet file types: [File Types](https://linuxconfig.org/identifying-file-types-in-linux)
+/bin - executable programs available to single user mode (/usr/bin/ contains more, multi-user executables)
+/dev - device nodes that interact with hardwar/software
+/etc configuration files
+/proc "virtual" fie system. Contains run-time and configuration items. Stored in memory
+/sbin booting and recovery binaries (fsck, init, reboot, update)
+/usr non-essential files sun-directory, need not be on same partition as root directory.
+
+
+Link to description of different file types: [File Types](https://linuxconfig.org/identifying-file-types-in-linux)
 
 
