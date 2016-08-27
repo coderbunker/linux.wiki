@@ -72,9 +72,13 @@ initctl - similar (see http://upstart.ubuntu.com/cookbook)
 
 add a fake_service that runs on system start up
 
-    nano fake_service /etc/init.d/fake_service
-    cp /usr/local/bin/fake_service
+    nano fake_service /etc/init.d/fake_servicels -l
     chmod 755 /etc/init.d/fake_service
 
+##File System
+
+![](http://jplindquist.com/wp-content/uploads/2013/03/linux-filesystem.png)
+
+link to description of differnet file types: [File Types](https://linuxconfig.org/identifying-file-types-in-linux)
 
 
