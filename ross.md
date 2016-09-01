@@ -72,7 +72,7 @@ initctl - similar (see http://upstart.ubuntu.com/cookbook)
 
 add a fake_service that runs on system start up
 
-    nano fake_service /etc/init.d/fake_servicels -l
+    nano fake_service /etc/init.d/fake_service
     chmod 755 /etc/init.d/fake_service
 
 ##File System
@@ -89,4 +89,33 @@ add a fake_service that runs on system start up
 
 Link to description of different file types: [File Types](https://linuxconfig.org/identifying-file-types-in-linux)
 
+##Kernel
+
+Find out which command line a system was booted with:
+
+    cat /proc/cmdline
+
+Kernel Config File:
+
+    /usr/src/linux-headers-3.13.0-93-generic/scripts/kernel-doc
+
+### sysctl Read and tune kernel parameters at runtime
+
+All parameters reside on pseudofiles in /proc/sys, and boot configuration options are in file /etc/syscntl.conf
+
+###Lab 6.2
+
+Current max pid:
+
+    cat /proc/sys/kernel/pid_max 
+
+Change max pid:
+
+    sysctl -w kernel.pid_max=32000
+
+### ifconfig - displays information about all internet interface devices on your machine
+
+[ifconfig output explained](http://www.aboutlinux.info/2006/11/ifconfig-dissected-and-demystified.html)
+
+##Kernel Modules
 
