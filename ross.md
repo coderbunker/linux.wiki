@@ -133,6 +133,6 @@ Display information about a module:
 
 ###Device Nodes
 
-http://i.imgur.com/LOJw2tn.png
+http://imgur.com/LOJw2tn
 
 
