@@ -117,5 +117,22 @@ Change max pid:
 
 [ifconfig output explained](http://www.aboutlinux.info/2006/11/ifconfig-dissected-and-demystified.html)
 
-##Kernel Modules
+##Kernel Modules 7.0
+
+List modules:
+    lsmod
+
+Add/Remove modules:
+    modprobe
+    modprobe -r
+
+Display information about a module:
+    modinfo
+
+##udev
+
+###Device Nodes
+
+![](http://imgur.com/LOJw2tn)
+
 
