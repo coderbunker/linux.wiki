@@ -79,11 +79,20 @@ add a fake_service that runs on system start up
 
 ![](http://jplindquist.com/wp-content/uploads/2013/03/linux-filesystem.png)
 
+See all filesystems mounted on boot:
+
+    cat /lib/init/fstab
+
+Modify which filesystems are mounted on boot:
+
+    nano /etc/fstab
+
 * /bin - executable programs available to single user mode (/usr/bin/ contains more, multi-user executables)
 * /dev - device nodes that interact with hardwar/software
 * /etc configuration files
 * /proc "virtual" fie system. Contains run-time and configuration items. Stored in memory
 * /sbin booting and recovery binaries (fsck, init, reboot, update)
+* /sys mount point for sysfs pesudo-filesystem, provides sysfs with info it needs to create device nodes
 * /usr non-essential files sun-directory, need not be on same partition as root directory.
 
 
@@ -130,6 +139,20 @@ Display information about a module:
     modinfo
 
 ##udev
+
+Runs as a daemon. Listens for signal from **uevent** kernel facility. Then "takes appropriate action to create or remove device nodes according to the rules"
+
+**udevadmin** utility used to manage udev
+**/etc/udev/udev.conf** is location of udev config file
+**/etc/udev/rules.d** contains rules for device naming
+
+###udev rules
+
+    find / -name rules.d
+
+    /etc/udev/rules.d
+    /lib/udev/rules.d #most rules found here
+    /dev/.udev/rules.d #rules for root found here
 
 ###Device Nodes
 
