@@ -158,4 +158,9 @@ Runs as a daemon. Listens for signal from **uevent** kernel facility. Then "take
 
 http://imgur.com/LOJw2tn
 
+#Partitioning and Formatting Disks
+
+
+
+
 
