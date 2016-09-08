@@ -227,7 +227,11 @@ Partition non-interactively:
     
     losetup /dev/loop1 imagefile
 
- make three partitions
+ make a label on loop device (not sure about this, need more research)
+
+     parted -s /dev/loop1 mklabel msdos
+
+  make three partitions
 
     parted -s /dev/loop1 unit MB mkpart primary ext4 0 256 
     parted -s /dev/loop1 unit MB mkpart primary ext4 256 512
@@ -237,6 +241,9 @@ Partition non-interactively:
 
     fdisk -l /dev/loop1
 
+##Encryption and Mounting FS on boot
+
+modify /etc/fstab
 
 
 
