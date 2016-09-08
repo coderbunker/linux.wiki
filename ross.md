@@ -190,6 +190,40 @@ manage disk partitions non-interactively from command line with:
 
     parted
 
+###Lab Chapter 9 Creating, Mounting and Partitioning a FS
+
+Create file of 0s:
+     dd if=/dev/zero of=imagefile bs=1M count=1024
+
+Put a FS on it:
+    mkfs.ext4 imagefile
+
+Mount it:
+    mkdir mntpoint
+    sudo mount -o loop imagefile mntpoint
+
+Unmount:
+    sudo umount mntpoint
+
+Partition interactively:
+    sudo fdisk -C 130 imagefile
+
+Partition non-interactively:
+
+  check for loop devices
+    losetup -f
+  check which loop slots in use
+    losetup -a
+  associate file with a loop device
+    losetup /dev/loop1 imagefile
+  make three partitions
+    parted -s /dev/loop1 unit MB mkpart primary ext4 0 256 
+    parted -s /dev/loop1 unit MB mkpart primary ext4 256 512
+    parted -s /dev/loop1 unit MB mkpart primary ext4 512 1024
+  check partition table
+    fdisk -l /dev/loop1
+
+
 
 
 
