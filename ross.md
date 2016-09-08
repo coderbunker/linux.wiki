@@ -158,6 +158,41 @@ Runs as a daemon. Listens for signal from **uevent** kernel facility. Then "take
 
 http://imgur.com/LOJw2tn
 
+##Partitions
+
+Display disks and info about them:
+
+    blkid
+    lsblk
+
+Backing up and restoring with dd:
+
+    dd if=/dev/sda of=mbrbackup bs=512 count=1
+    dd if=mbrbackup of=/dev/sda bs=512 count=1
+
+###fdisk
+
+    fdisk /dev/sda
+
+m-display menu
+p-list partition table
+n-create new partition
+d-delete partition
+t-change partition type
+w-write new partition table
+q-quit
+
+another way to view partitions:
+
+    cat /proc/partitions
+
+manage disk partitions non-interactively from command line with:
+
+    parted
+
+
+
+
 
 
 
