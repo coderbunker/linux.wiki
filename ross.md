@@ -245,7 +245,15 @@ Partition non-interactively:
 
 modify /etc/fstab
 
+## inodes
 
+Store information about the file. File names are stored in the directory file. See inode info with:
+
+    ls -lai
+
+[inode vs. directory file](http://s19.postimg.org/ijd4v9ysj/Screen_Shot_2016_09_20_at_11_02_42_PM.png)
+
+"Files" exist in three places. Data blocks, which never move, inodes, which contain all the information about the file, and directories, which are basically just tables with links to files.
 
 
 
