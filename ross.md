@@ -271,6 +271,26 @@ All filesystems mounted at boot are listed in /etc/fstab. At boot the command
 is executed, mounting all filesystems.
 
 
+#swap
+
+check swaps at
+
+    cat /proc/swaps
+
+check current memory usage with
+
+    free -o
+
+Check filesystem information with 
+    
+    dumpe2fs [filesystem]
+
+Change filesystem parameters
+
+    tune2fs
+
+
+
 
 
 
