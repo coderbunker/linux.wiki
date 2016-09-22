@@ -92,7 +92,7 @@ Modify which filesystems are mounted on boot:
 * /etc configuration files
 * /proc "virtual" fie system. Contains run-time and configuration items. Stored in memory
 * /sbin booting and recovery binaries (fsck, init, reboot, update)
-* /sys mount point for sysfs pesudo-filesystem, provides sysfs with info it needs to create device nodes
+* /sys mount point for sysfs pseudo-filesystem, provides sysfs with info it needs to create device nodes
 * /usr non-essential files sun-directory, need not be on same partition as root directory.
 
 
@@ -254,6 +254,22 @@ Store information about the file. File names are stored in the directory file. S
 [inode vs. directory file](http://s19.postimg.org/ijd4v9ysj/Screen_Shot_2016_09_20_at_11_02_42_PM.png)
 
 "Files" exist in three places. Data blocks, which never move, inodes, which contain all the information about the file, and directories, which are basically just tables with links to files.
+
+###chattr flags
+
+-a append-only
+-i immutable
+-d no-dump
+-a no atime update
+
+##Mounting and Unmounting
+
+All filesystems mounted at boot are listed in /etc/fstab. At boot the command
+
+    mount -a /etc/fstab
+
+is executed, mounting all filesystems.
+
 
 
 
