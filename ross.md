@@ -289,7 +289,11 @@ Change filesystem parameters
 
     tune2fs
 
+#LVM
 
+Logical Volume Management - abstraction layer between OS and physical drives. Use cases include creating a volume that spans across physical drives.
+
+![](https://postimg.org/image/y5uslbtcv/)
 
 
 
