@@ -293,7 +293,7 @@ Change filesystem parameters
 
 Logical Volume Management - abstraction layer between OS and physical drives. Use cases include creating a volume that spans across physical drives.
 
-![](https://postimg.org/image/y5uslbtcv/)
+[![Screen Shot 2016-10-06 at 10.04.23 PM.png](https://s19.postimg.org/3oexts603/Screen_Shot_2016_10_06_at_10_04_23_PM.png)](https://postimg.org/image/y5uslbtcv/)
 
 
 
