@@ -251,7 +251,7 @@ Store information about the file. File names are stored in the directory file. S
 
     ls -lai
 
-[inode vs. directory file](http://s19.postimg.org/ijd4v9ysj/Screen_Shot_2016_09_20_at_11_02_42_PM.png)
+[![Screen Shot 2016-09-20 at 11.02.42 PM.png](https://s19.postimg.org/ijd4v9ysj/Screen_Shot_2016_09_20_at_11_02_42_PM.png)](https://postimg.org/image/ox27yj3of/)
 
 "Files" exist in three places. Data blocks, which never move, inodes, which contain all the information about the file, and directories, which are basically just tables with links to files.
 
@@ -291,7 +291,7 @@ Change filesystem parameters
 
 #LVM
 
-Logical Volume Management - abstraction layer between OS and physical drives. Use cases include creating a volume that spans across physical drives.
+Logical Volume Management - abstraction layer between OS and physical drives. Use cases include creating a volume that spans across physical drives. Advantage is that it is easy to resize and extents (the segments of a LVM) need not come from contiguous sections of a physical drive.
 
 [![Screen Shot 2016-10-06 at 10.04.23 PM.png](https://s19.postimg.org/3oexts603/Screen_Shot_2016_10_06_at_10_04_23_PM.png)](https://postimg.org/image/y5uslbtcv/)
 
