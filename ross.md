@@ -1,5 +1,3 @@
-#Notes Week 0 - 
-
 Background stuff for people who want a refresher on basic linux knowledge:
 
 [Linux Basic File System](http://www.thegeekstuff.com/2010/09/linux-file-system-structure/?utm_source=tuicool)
@@ -47,8 +45,6 @@ Go into sites-available directory and create a symbolic link to your config file
 
     ln -s /etc/nginx/sites-available/example.com /etc/nginx/sites-enabled/
     rm /etc/nginx/sites-enabled/default
-
-# Notes Week 1 -
 
 ## GRUB:
 
@@ -296,8 +292,27 @@ Logical Volume Management - abstraction layer between OS and physical drives. Us
 [![Screen Shot 2016-10-06 at 10.04.23 PM.png](https://s19.postimg.org/3oexts603/Screen_Shot_2016_10_06_at_10_04_23_PM.png)](https://postimg.org/image/y5uslbtcv/)
 
 
+#RAID - Redundant Array Independent Disks
 
+### Mirroring
+writing same data to more than one disk
+### Striping
+splitting data into more than one disk
+### Parity
+extra data stored to allow problem detection and repair, fault tolerance
 
+Manage Linux software RAID with:
 
+    mdadm
+
+###RAID Levels
+
+0 - Striping only
+1 -  Mirroring only
+5 - Rotating parity stripe
+6 -  Like 5, but dual parity, requires 4 disks, but can stand the loss of two. More "important" than 5
+10 - Mirrored and striped, 4 disks needed
+
+[![ag_ch_intro_vmu20_t.gif](https://s19.postimg.org/me7dtwfoj/ag_ch_intro_vmu20_t.gif)](https://postimg.org/image/9zkltko67/)
 
 
