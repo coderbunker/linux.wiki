@@ -308,9 +308,13 @@ Manage Linux software RAID with:
 ###RAID Levels
 
 0 - Striping only
+
 1 -  Mirroring only
+
 5 - Rotating parity stripe
+
 6 -  Like 5, but dual parity, requires 4 disks, but can stand the loss of two. More "important" than 5
+
 10 - Mirrored and striped, 4 disks needed
 
 [![ag_ch_intro_vmu20_t.gif](https://s19.postimg.org/me7dtwfoj/ag_ch_intro_vmu20_t.gif)](https://postimg.org/image/9zkltko67/)
