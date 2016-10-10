@@ -319,4 +319,21 @@ Manage Linux software RAID with:
 
 [![ag_ch_intro_vmu20_t.gif](https://s19.postimg.org/me7dtwfoj/ag_ch_intro_vmu20_t.gif)](https://postimg.org/image/9zkltko67/)
 
+#Security
+
+***
+
+##Physical Security Methods
+
+###Set BIOS password - y
+
+Instructions for Ubuntu systems here [here:](https://help.ubuntu.com/community/Grub2/Passwords)
+
+###File system mounting options
+
+    nodev #prevents the creation of device nodes on this file system
+
+    nosuid #prevents setuid and setgid from working on filesystem
+
+    ro #read-only
 
