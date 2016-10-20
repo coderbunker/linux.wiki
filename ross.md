@@ -337,3 +337,21 @@ Instructions for Ubuntu systems here [here:](https://help.ubuntu.com/community/G
 
     ro #read-only
 
+##SELinux
+
+Modes -
+
+Enforcing -  access denied according to policy
+
+Permissive - access granted but all warnings given about access that would be denied if mode was Enforcing
+
+Disabled - what it sounds like
+
+Can change these settings by modifying:
+
+    /etc/selinux/config
+
+Files, when created, inherit the security context of their parent directory. When moved, they often keep the context of their parent directory even in the new directory. This can be changed with the tool
+
+   restorecon
+
