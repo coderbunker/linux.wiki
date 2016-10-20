@@ -297,6 +297,22 @@ Logical Volume Management - abstraction layer between OS and physical drives. Us
 
 [![Screen Shot 2016-10-06 at 10.04.23 PM.png](https://s19.postimg.org/3oexts603/Screen_Shot_2016_10_06_at_10_04_23_PM.png)](https://postimg.org/image/y5uslbtcv/)
 
+##Setting up a Logical Volume
+
+1. Use VirtualBox to create two new physical disks
+
+2. Format them with mkfs:
+
+    sudo mkfs -t ext4 /dev/sdc1
+    sudo mkfs -t ext4 /dev/sdd1
+
+3. Create two primary partitions with fdisk
+
+4. Now create a volume group:
+
+    sudo vgcreate vol1 /dev/sdc1 /dev/sdd1
+
+5.
 
 #RAID - Redundant Array Independent Disks
 
