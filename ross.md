@@ -239,6 +239,12 @@ Partition non-interactively:
 
 ##Encryption and Mounting FS on boot
 
+    cryptsetup  ###used to encrypt
+
+Encrypt a device using:
+
+    sudo cryptsetup luksFormat [device]
+
 modify /etc/fstab
 
 ## inodes
