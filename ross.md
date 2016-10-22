@@ -361,7 +361,7 @@ Instructions for Ubuntu systems here [here:](https://help.ubuntu.com/community/G
 
 ##SELinux
 
-[selinux confic file](https://www.centos.org/docs/5/html/5.1/Deployment_Guide/s3-SELinux-files-etc-sysconfig-selinux.html)
+[selinux config file](https://www.centos.org/docs/5/html/5.1/Deployment_Guide/s3-SELinux-files-etc-sysconfig-selinux.html)
 
 Modes -
 
@@ -378,4 +378,8 @@ Can change these settings by modifying:
 Files, when created, inherit the security context of their parent directory. When moved, they often keep the context of their parent directory even in the new directory. This can be changed with the tool
 
    restorecon
+
+##AppArmor
+
+[Setup AppArmor](http://www.thegeekstuff.com/2014/03/apparmor-ubuntu/)
 
