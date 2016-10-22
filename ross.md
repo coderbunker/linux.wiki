@@ -361,6 +361,8 @@ Instructions for Ubuntu systems here [here:](https://help.ubuntu.com/community/G
 
 ##SELinux
 
+[selinux confic file](https://www.centos.org/docs/5/html/5.1/Deployment_Guide/s3-SELinux-files-etc-sysconfig-selinux.html)
+
 Modes -
 
 Enforcing -  access denied according to policy
