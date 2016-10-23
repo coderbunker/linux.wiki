@@ -1,6 +1,5 @@
 Background stuff for people who want a refresher on basic linux knowledge:
 
-[Linux Basic File System](http://www.thegeekstuff.com/2010/09/linux-file-system-structure/?utm_source=tuicool)
 [Get faster in Bash](http://teohm.com/blog/shortcuts-to-move-faster-in-bash-command-line/)
 
 Install everything:
@@ -72,6 +71,8 @@ add a fake_service that runs on system start up
     chmod 755 /etc/init.d/fake_service
 
 ##File System
+
+[Linux Basic File System](http://www.thegeekstuff.com/2010/09/linux-file-system-structure/?utm_source=tuicool)
 
 ![](http://jplindquist.com/wp-content/uploads/2013/03/linux-filesystem.png)
 
