@@ -382,5 +382,6 @@ Files, when created, inherit the security context of their parent directory. Whe
 ##AppArmor
 
 [Setup AppArmor](http://www.thegeekstuff.com/2014/03/apparmor-ubuntu/)
+
 [AppArmor Wiki](http://wiki.apparmor.net/index.php/Main_Page)
 
