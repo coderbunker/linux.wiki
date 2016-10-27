@@ -424,7 +424,9 @@ parent shell awakens
 
 Unless: process is run in background using '&', then the parent does not wait, and is free to execute a new command
 
+    ldd [path of program] shows what shared libraries a program needs
 
+    ldconfig #runs at runtime and links all the shared libraries, must be run as root
 
 
 
