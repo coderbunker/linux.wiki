@@ -386,3 +386,47 @@ Files, when created, inherit the security context of their parent directory. Whe
 
 [AppArmor Wiki](http://wiki.apparmor.net/index.php/Main_Page)
 
+#Processes
+
+###Threads - Process flows. Some processes have multiple flows and are referred to as multi-threaded processes. Linux treats each "thread" as a process.
+
+###Attributes
+
+[] around a process indicates that it is run by the kernel
+
+###Permissions
+
+###Modes 
+
+user (limited privilege)
+
+kernel (more privilege and more direct access to hardware)
+
+##ulimit
+
+    ulimit -a #lists all current limits
+
+Changes to ulimit effect current shell only. To change for all users, must modify
+
+    /etc/security/limits.conf
+
+### When user executes a command:
+
+new process is forked from login shell
+
+wait system call puts parent process to sleep
+
+exec system call puts command in child process' memory space
+
+command executes, child process dies
+
+parent shell awakens
+
+Unless: process is run in background using '&', then the parent does not wait, and is free to execute a new command
+
+
+
+
+
+
+
