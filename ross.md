@@ -428,6 +428,22 @@ Unless: process is run in background using '&', then the parent does not wait, a
 
     ldconfig #runs at runtime and links all the shared libraries, must be run as root
 
+##Most useful ps options:
+
+    ps -r #running processes
+
+    ps -u #user oriented
+
+
+#System Monitoring
+
+[![Screen Shot 2016-11-03 at 4.01.42 PM.png](https://s19.postimg.org/422kz8axv/Screen_Shot_2016_11_03_at_4_01_42_PM.png)](https://postimg.org/image/8b7b1ee73/)
+
+[![Screen Shot 2016-11-03 at 4.01.37 PM.png](https://s19.postimg.org/t9dgzhe1v/Screen_Shot_2016_11_03_at_4_01_37_PM.png)](https://postimg.org/image/3ql4mguhr/)
+
+[![Screen Shot 2016-11-03 at 4.00.41 PM.png](https://s19.postimg.org/e1xhf4m77/Screen_Shot_2016_11_03_at_4_00_41_PM.png)](https://postimg.org/image/5jo1asfof/)
+
+
 
 
 
