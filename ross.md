@@ -444,7 +444,15 @@ Unless: process is run in background using '&', then the parent does not wait, a
 [![Screen Shot 2016-11-03 at 4.00.41 PM.png](https://s19.postimg.org/e1xhf4m77/Screen_Shot_2016_11_03_at_4_00_41_PM.png)](https://postimg.org/image/5jo1asfof/)
 
 
+#Process Monitoring
 
+[![linuxPScommands.png](https://s19.postimg.org/t1mnyw50j/linux_PScommands.png)](https://postimg.org/image/9js0iy82n/)
+
+-Three types of commands: UNIX (-before options), BSD (no - before options, GNU (-- before options)
+
+-PS command uses /proc directory associated with each process to display data
+
+    ps auxf displays 'ancestry' of processes
 
 
 
