@@ -511,3 +511,14 @@ where:
 
 #I/O Scheduling
 
+Find out whether disk is rotational or SSD:
+
+    cat /sys/block/[device]/queue/rotational
+
+Check which scheduler is being used:
+
+   cat /sys/block/[device]/queue/scheduler
+
+Change scheduler between noop/deadline/cfq:
+
+    echo [noop/deadline/cfq] > /sys/block/[device]/queue/scheduler #must be root
