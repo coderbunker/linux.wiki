@@ -480,4 +480,34 @@ Options:
     ionice [-c class] [-n level] [-t] -p PID...
     ionice [-c class] [-n level] [-t] command [argument...]
 
+###I/O Scheduling Classes
+
+Idle - Cannot access disk I/O unless no other programs are using it after a defined period
+
+Best Effort - [Default] Programs serviced one by one, based on priority
+
+Real Time - Gets first access. Able to starve other processes. Priority determines amount of time it gets
+
+##bonnie++
+
+Benchmarks system performance
+
+    time sudo bonnie++ -n 0 -u 0 -r 100 -f -b -d /mnt
+
+where:
+
+• -n 0 means don’t perform the file creation tests.
+
+• -u 0 means run as root.
+
+• -r 100 means pretend you have 100 MB of RAM.
+
+• -f means skip per character I/O tests.
+
+• -b means do a fsync after every write, which forces flushing to disk rather than just writing to cache.
+
+• -d /mnt just specifies the directory to place the temporary file created; make sure it has enough space, in this case
+300 MB, available.
+
+#I/O Scheduling
 
