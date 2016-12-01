@@ -455,4 +455,29 @@ Unless: process is run in background using '&', then the parent does not wait, a
     ps auxf displays 'ancestry' of processes
 
 
+#I/O Monitoring and Tuning
+
+##iostat -  monitor system i/o activity
+
+    iostat -N #displays device name in different format
+
+    iostat -x #extended report
+
+###iostat extented fields:
+
+[![iostatExFields.png](https://s19.postimg.org/dw43bkrc3/iostat_Ex_Fields.png)](https://postimg.org/image/n3wbs9ye7/)
+
+##iotop - constantly updated table of current i/o usage
+
+Options:
+
+-o only processes actually performing i/o
+
+-P only processes, as opposed to all threads
+
+##ionice - set priority for processes
+
+    ionice [-c class] [-n level] [-t] -p PID...
+    ionice [-c class] [-n level] [-t] command [argument...]
+
 
