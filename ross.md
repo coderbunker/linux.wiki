@@ -522,3 +522,16 @@ Check which scheduler is being used:
 Change scheduler between noop/deadline/cfq:
 
     echo [noop/deadline/cfq] > /sys/block/[device]/queue/scheduler #must be root
+
+#Memory Monitoring Tools
+
+[![MemoryTuning.png](https://s19.postimg.org/rtdzs58ir/Memory_Tuning.png)](https://postimg.org/image/wfa40hu1r/)
+
+###vmstat
+
+Displays info about system memory usage, I/O, among other things
+
+[![vmStatOutputs.png](https://s19.postimg.org/w3snnqdlv/vm_Stat_Outputs.png)](https://postimg.org/image/q2uyqnqzj/)
+
+    cat /proc/meminfo #displays detailed info about memory usage
+
