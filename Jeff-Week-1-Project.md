@@ -29,10 +29,16 @@ END
 
 install webserver: nginx
 -------------
+```bash
 sudo apt-get update
 sudo apt-get install nginx
 ip addr show eth0 | grep inet | awk '{ print $2; }' | sed 's/\/.*$//'
+
 > 10.0.2.15
+
 > fe80::a00:27ff:fe6c:cb39
+
 curl http://10.0.2.15
+
 > Nginx welcome info
+```
