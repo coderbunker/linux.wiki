@@ -41,4 +41,6 @@ ip addr show eth0 | grep inet | awk '{ print $2; }' | sed 's/\/.*$//'
 curl http://10.0.2.15
 
 > Nginx welcome info
+
+sudo update-rc.d nginx defaults
 ```
