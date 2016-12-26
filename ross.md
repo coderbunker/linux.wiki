@@ -535,3 +535,10 @@ Displays info about system memory usage, I/O, among other things
 
     cat /proc/meminfo #displays detailed info about memory usage
 
+#Package Management
+
+###Types of Packages
+
+Binary - contain executable files and libraries. Architecture dependent. Must be compiled for each type of machine.
+
+Source - used to generate binary packages. One source package can be used for multiple architectures.
