@@ -542,3 +542,17 @@ Displays info about system memory usage, I/O, among other things
 Binary - contain executable files and libraries. Architecture dependent. Must be compiled for each type of machine.
 
 Source - used to generate binary packages. One source package can be used for multiple architectures.
+
+##Git
+
+    mkdir git-test
+    cd git-test
+    git init
+    echo some junk > somejunkfile
+    git add somejunkfile
+    git status
+    echo another line >> somejunkfile
+    git diff
+    git config user.name "someone"
+    git config user.email "someone@someplace.com"
+    git commit -m "First Commit" --author="Ross <rcoupvc@yahoo.com>"
