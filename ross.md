@@ -579,8 +579,28 @@ Source - used to generate binary packages. One source package can be used for mu
 
     dpkg -P [package] #remove package and it's config files (PURGE)
 
+#apt
 
+###Queries/Commands (apt-cache)
 
+    apt-cache search [package] #search repositories for package
 
+    apt-cache show [package] #get basic information about package
 
+    apt-cache showpkg [package] #get more detailed information about package
 
+    apt-cache depends [package] #show package dependencies
+   
+###Queries/Commands (apt-get)
+
+Sources of package repositories located in /etc/apt/sources.list
+
+    apt-get update #update
+
+    apt-get upgrade #apply updates to already installed packages
+
+    apt-get dist-upgrade #smart upgrade which removes obsolete packages and installs new dependencies
+
+    apt-get autoremove #clear cache and package files already installed
+
+    apt-get clean #save space
