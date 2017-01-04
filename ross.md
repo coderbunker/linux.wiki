@@ -556,3 +556,25 @@ Source - used to generate binary packages. One source package can be used for mu
     git config user.name "someone"
     git config user.email "someone@someplace.com"
     git commit -m "First Commit" --author="Ross <rcoupvc@yahoo.com>"
+
+@dpkg
+
+###Queries
+
+dpkg -l #list all packages installed
+
+dpkg -L [package] #list all files in the package
+
+dpkg -p [package] #list info about the installed package
+
+dpkg -I [.deb file] #show info about the package file
+
+dpkg -c [.deb file] #list files in the package file
+
+dpkg -V [package] #verify package integrity
+
+
+
+
+
+
