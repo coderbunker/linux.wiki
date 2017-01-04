@@ -561,17 +561,17 @@ Source - used to generate binary packages. One source package can be used for mu
 
 ###Queries
 
-dpkg -l #list all packages installed
+    dpkg -l #list all packages installed
 
-dpkg -L [package] #list all files in the package
+    dpkg -L [package] #list all files in the package
 
-dpkg -p [package] #list info about the installed package
+    dpkg -p [package] #list info about the installed package
 
-dpkg -I [.deb file] #show info about the package file
+    dpkg -I [.deb file] #show info about the package file
 
-dpkg -c [.deb file] #list files in the package file
+    dpkg -c [.deb file] #list files in the package file
 
-dpkg -V [package] #verify package integrity
+    dpkg -V [package] #verify package integrity
 
 
 
