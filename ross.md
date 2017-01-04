@@ -559,7 +559,7 @@ Source - used to generate binary packages. One source package can be used for mu
 
 @dpkg
 
-###Queries
+###Queries/Commands
 
     dpkg -l #list all packages installed
 
@@ -572,6 +572,12 @@ Source - used to generate binary packages. One source package can be used for mu
     dpkg -c [.deb file] #list files in the package file
 
     dpkg -V [package] #verify package integrity
+
+    dpkg -i [.deb file] #install or update package
+
+    dpkg -r [package] #remove package but not it's config files
+
+    dpkg -P [package] #remove package and it's config files (PURGE)
 
 
 
