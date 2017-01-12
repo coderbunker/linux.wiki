@@ -147,11 +147,12 @@ We'll install and run: https://github.com/coderbunker/logsws
 * configure nginx to point to appserver (make sure nginx is configured to proxy Websocket connections!)
 * test from a browser that you can connect to the ap
 
-## Week 4: install an app server service with upstart
-* use the appserver created on week 3
-* install a appserver as service that automatically start if stop using upstart
+## Week 4: install an app server service with upstart/systemd
+* see which management service you have installed in you machine
+* use the appserver created on week 3 to install as service 
 * use daemon-start-stop to handle the app
 * create a log file to follow up the service
+* this service is always enabled so test if you stop how the service start again. 
 
 look into this documentation [install app node.js as a service](https://github.com/cvee/node-upstart)
 
