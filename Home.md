@@ -161,10 +161,10 @@ look into this documentation [install app node.js as a service](https://github.c
 * create an instance to monitor app server
 * test that is monitor and visualice log 
 
-## Week 5: separating the app into separate machine instances
+## Week 6: separating the app into separate machine instances
 
 * use centralized logging for all instances
 
-## Week 6: automation
+## Week 7: automation
 
 * use ansible to automate the installation so far
