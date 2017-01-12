@@ -147,10 +147,24 @@ We'll install and run: https://github.com/coderbunker/logsws
 * configure nginx to point to appserver (make sure nginx is configured to proxy Websocket connections!)
 * test from a browser that you can connect to the ap
 
-## Week 4: separating the app into separate machine instances
+## Week 4: install an app server service with upstart
+* use the appserver created on week 3
+* install a appserver as service that automatically start if stop using upstart
+* use daemon-start-stop to handle the app
+* create a log file to follow up the service
+
+look into this documentation [install app node.js as a service](https://github.com/cvee/node-upstart)
+
+## Week 5: Monitor the app server with monit
+
+* install monit 
+* create an instance to monitor app server
+* test that is monitor and visualice log 
+
+## Week 5: separating the app into separate machine instances
 
 * use centralized logging for all instances
 
-## Week 5: automation
+## Week 6: automation
 
 * use ansible to automate the installation so far
