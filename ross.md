@@ -579,11 +579,13 @@ Source - used to generate binary packages. One source package can be used for mu
 
     dpkg -P [package] #remove package and it's config files (PURGE)
 
+    dpkg -s version currently installed
+
 #apt
 
 ###Queries/Commands (apt-cache)
 
-    apt-cache search [package] #search repositories for package
+    apt-cache search [package/search term] #search repositories for package
 
     apt-cache show [package] #get basic information about package
 
@@ -609,13 +611,18 @@ Sources of package repositories located in /etc/apt/sources.list
 
 ###/etc/passwd entry for users
 
-vagrant:x:1000:1000::/home/vagrant:/bin/bash
+    vagrant:x:1000:1000::/home/vagrant:/bin/bash
 
 username:userpassword:UID(User ID):GID(Group ID):comment:homedirectory:loginshell
 
+###/etc/shadow entry for users
+
+    nobody:*:17022:0:99999:7:::
+
+username:encryptedpassword:dayssince1970pwchanged:daysuntilchange:whenmustchange:7:::
     /etc/login.defs #contains control definitions for the login package
 
-##Adding a User
+##User Management Commands
 
 Adds user, but administrator must then assign a password
 
@@ -633,4 +640,24 @@ Change password policies
 
    chage [-m mindays] [-M maxdays] [-d lastday] 
    chage -d 0 [username]
+
+Restricted shell (rbash)
+
+When creating a new user, specify their login shell as rbash to give them restricted access to the system
+
+###SCP Secure Copy
+
+Copy the file "foobar.txt" from a remote host to the local host
+
+    scp your_username@remotehost.edu:foobar.txt /some/local/directory
+
+Copy the file "foobar.txt" from the local host to a remote host
+
+    scp foobar.txt your_username@remotehost.edu:/some/remote/directory
+
+##SSH Configuration for use without password
+
+    
+
+
 
