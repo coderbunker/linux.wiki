@@ -620,6 +620,7 @@ username:userpassword:UID(User ID):GID(Group ID):comment:homedirectory:loginshel
     nobody:*:17022:0:99999:7:::
 
 username:encryptedpassword:dayssince1970pwchanged:daysuntilchange:whenmustchange:7:::
+
     /etc/login.defs #contains control definitions for the login package
 
 ##User Management Commands
