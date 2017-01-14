@@ -11,12 +11,13 @@ Step 1:
 We first need to install the apparmor-utils package.
 sudo apt-get install apparmor-utils
 Once it’s done installing you should be able to access these commands:
-## aa-logprof
-# aa-status
-# aa-autodep
-# aa-enforce
-# aa-complain
-Step 2:
+### aa-logprof
+### aa-status
+## aa-autodep
+## aa-enforce
+### aa-complain
+
+##Step 2:
 Let’s create our first profile. I’ll use pidgin.
 # aa-autodep pidgin
 This will create the pidign profile in complain mode. Complain mode will audit violations but not stop them.
