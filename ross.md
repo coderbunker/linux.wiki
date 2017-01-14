@@ -604,3 +604,30 @@ Sources of package repositories located in /etc/apt/sources.list
     apt-get autoremove #clear cache and package files already installed
 
     apt-get clean #save space
+
+# User Account Management
+
+###/etc/passwd entry for users
+
+vagrant:x:1000:1000::/home/vagrant:/bin/bash
+
+username:userpassword:UID(User ID):GID(Group ID):comment:homedirectory:loginshell
+
+    /etc/login.defs #contains control definitions for the login package
+
+##Adding a User
+
+Adds user, but administrator must then assign a password
+
+    sudo useradd [username]
+
+Deletes a user, but leaves their home directory unless -r option is used. All their files will be left on the system regardless
+
+    sudo userdel [username]
+
+Change characteristics of user accounts. Use -L to lock an account. Use -U to unlock.
+
+    sudo usermod [username]
+
+
+
