@@ -629,5 +629,8 @@ Change characteristics of user accounts. Use -L to lock an account. Use -U to un
 
     sudo usermod [username]
 
+Change password policies
 
+   chage [-m mindays] [-M maxdays] [-d lastday] 
+   chage -d 0 [username]
 
