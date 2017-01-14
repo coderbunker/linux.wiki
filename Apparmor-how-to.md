@@ -68,19 +68,19 @@ https://launchpad.net/apparmor-profiles
 
 3) Apparmor profiles can get complicated. Don’t bother trying to profile something like compiz, there’s no real point. A program like Pidgin or xchat is perfect though.
 
-#Creating Strong Profiles 
+##Creating Strong Profiles 
 
 There are a few things to make note of when aiming to create very strong AppArmor profiles. Get used to everything above here so you’ve got your bearing before looking below.
 
-##1) Abstractions
+###1) Abstractions
 
 Abstractions are generic templates that can be imported into AppArmor profiles. Most profiles come with at least a few abstractions. Abstractions are dangerous – they can pull in other abstractions within them, and lead to far more rights than your program may need. Creating with abstractions is easy but your profiles will be stronger without them. If you’re going to use abstractions always review what you’re pulling in.
 
-##2) Owner Tag
+###2) Owner Tag
 
 The “owner” tag is your friend. Sometimes you have to give a program really unruly access to your file system (/home/** rw). Using the “owner” tag means that (in the case of /home/** rw) the profiled program can only read/write to files that it has ownership of. This is a really useful tag and I suggest you make use of it wherever possible. Programs mostly just need access to their own files and folders, especially for write access, and owner is great for enforcing this.
 
-##3) Know Which Execution Rules To Use
+###3) Know Which Execution Rules To Use
 
 There are four execution rules: ix, Cx, Px, and Ux. Knowing when to use them is important, but not difficult.
 
@@ -98,7 +98,7 @@ A child process is very good for situations where you don’t want the process t
 
 As you create more profiles this all becomes much easier and intuitive.
 
-##4) Avoid UX, Be Wary Of PX/CX
+###4) Avoid UX, Be Wary Of PX/CX
 
 There are three execution rules that can let an attacker gain privileges, CX, PX, and UX.
 
