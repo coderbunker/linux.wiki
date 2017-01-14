@@ -58,17 +58,17 @@ if it isn’t working still set it back to complain:
 The first few times I set up a profile I ended up with a super convoluted mess. It was terrible. I wiped it, started over and actually *thought* before I hit “allow” or “inherit” and in very little time I was able to create many profiles for my programs.
 Profiles are stored in /etc/apparmor.d/<path.path.path> so for pidgin it’s /etc/apparmor.d/usr.bin.pidgin. You can manually edit the profiles with a text editor. This is really simple and I suggest you have a look at a few profiles before you start.
 
-Tips:
+##Tips:
 
-##1) Instead of aa-autodep you can try aa-genprof, which will try to build a partial profile for you.
+1) Instead of aa-autodep you can try aa-genprof, which will try to build a partial profile for you.
 
-##2) Development profiles can be a great place to start. You can get them here:
+2) Development profiles can be a great place to start. You can get them here:
 
 https://launchpad.net/apparmor-profiles
 
-##3) Apparmor profiles can get complicated. Don’t bother trying to profile something like compiz, there’s no real point. A program like Pidgin or xchat is perfect though.
+3) Apparmor profiles can get complicated. Don’t bother trying to profile something like compiz, there’s no real point. A program like Pidgin or xchat is perfect though.
 
-Creating Strong Profiles 
+#Creating Strong Profiles 
 
 There are a few things to make note of when aiming to create very strong AppArmor profiles. Get used to everything above here so you’ve got your bearing before looking below.
 
