@@ -108,7 +108,7 @@ Attackers can potentially escalate privileges by moving to a new process under a
 
 Always use a capital P/C. This ‘sanitizes’ the environment, which removes specific variables that could be passed along to the new process. You very rarely can’t sanitize the environment and it’s far more secure to do so.
 
-##5) Don’t Allow Writing To Areas You Can Map
+###5) Don’t Allow Writing To Areas You Can Map
 
 Mapping a file to memory can potentially allow an attacker to move forward in an exploit, either by then marking it as executable or using ROP. If an attacker can write to an area it’s best not to allow it to be mapped. If it’s absolutely necessary make sure to restrict it with an ‘owner’ tag, at the very least. This is usually the case for cache files and sometimes /tmp. Avoiding the combination is a good idea
 
