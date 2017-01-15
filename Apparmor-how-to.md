@@ -22,6 +22,8 @@ Once it’s done installing you should be able to access these commands:
 #Step 2:
 Let’s create our first profile. I’ll use pidgin.
 ### aa-autodep pidgin
+_(I read elsewhere it would be safer to provide entire path like `\bin\pidgin`)_  
+  
 This will create the pidign profile in complain mode. Complain mode will audit violations but not stop them.
 
 #Step 3:
@@ -114,7 +116,11 @@ Always use a capital P/C. This ‘sanitizes’ the environment, which removes sp
 Mapping a file to memory can potentially allow an attacker to move forward in an exploit, either by then marking it as executable or using ROP. If an attacker can write to an area it’s best not to allow it to be mapped. If it’s absolutely necessary make sure to restrict it with an ‘owner’ tag, at the very least. This is usually the case for cache files and sometimes /tmp. Avoiding the combination is a good idea
 
 This isn’t all you can do. Very specific rules with file extensions are one more way to be secure. Use your imagination
+  
+  
 
 ....................SOME OTHER LINKS about howto use AppArmor BELOW........................................
+  
+  
 
 https://www.youtube.com/watch?v=o2xa8JYcrmw    stunning German accent to listen too here, unfortunately the console characters are so small that you can't really read what is being done
