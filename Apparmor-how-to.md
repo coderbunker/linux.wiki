@@ -1,4 +1,4 @@
-http://www.insanitybit.com/2012/05/29/apparmor-how-to/
+copied from http://www.insanitybit.com/2012/05/29/apparmor-how-to/
 
 May 29, 2012 by insanitybit
 A short guide to get you started on AppArmor
