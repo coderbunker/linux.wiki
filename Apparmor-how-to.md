@@ -8,11 +8,12 @@ AppArmor is a linux security module that allows for path based mandatory access 
 This post is just a short crash course to get you set up and using apparmor.
 
 #Step 1:
-We first need to install the apparmor-utils package.
-sudo apt-get install apparmor-utils
+We first need to install the apparmor-utils package.  
+`sudo apt-get install apparmor-utils`  
+
 Once it’s done installing you should be able to access these commands:
 
-### aa-logprof
+### `aa-logprof`
 ### aa-status
 ### aa-autodep
 ### aa-enforce
