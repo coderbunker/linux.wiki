@@ -123,4 +123,5 @@ This isn’t all you can do. Very specific rules with file extensions are one mo
   
   
 
-https://www.youtube.com/watch?v=o2xa8JYcrmw    stunning German accent to listen too here, unfortunately the console characters are so small that you can't really read what is being done
+- https://www.youtube.com/watch?v=o2xa8JYcrmw    _stunning German accent to listen too here, unfortunately the console characters are so small that you can't really read what is being done_  
+- https://www.youtube.com/watch?v=gRdqbc-zXhk   _same presentation as the above basically but with full screen console (so you can actually read what's going on)_
