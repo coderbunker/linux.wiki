@@ -659,6 +659,18 @@ Copy the file "foobar.txt" from the local host to a remote host
 ##SSH Configuration for use without password
 
     
+# Groups
+
+##Group management
+
+groupadd, groupdel, groupmod
+
+   usermod -G [group] [user]
+
+This command will also remove them from groups not listed.
+
+
+
 
 
 
