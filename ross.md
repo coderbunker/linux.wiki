@@ -669,6 +669,39 @@ groupadd, groupdel, groupmod
 
 This command will also remove them from groups not listed.
 
+#File Permissions and Ownership
+
+    -rw-rw-r-- 1 vagrant vagrant    50 Oct 27 14:29 abc
+
+1. Type of file
+2. read/write/execute (owner/group/world)
+3. user name/group name
+
+Permissions tested user>group>world
+
+###Permissions octal shorthand
+
+4 = read permission
+
+2 = write permission
+
+1 = execute permission
+
+Thus, 7 for rwx, 6 rw-, 1 --x
+
+###Access Control Lists
+
+getfacl file|directory
+
+-m : modify
+
+-x : remove
+
+    sudo setfacl -m u:vagrant:r /home/sloan/chownfile 
+    #allow to read file in Sloan's home directory without modifying permissions
+
+    sudo setfacl -x u:vagrant /home/sloan/chownfile
+    #remove access to file
 
 
 
