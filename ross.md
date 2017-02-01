@@ -689,6 +689,8 @@ Permissions tested user>group>world
 
 Thus, 7 for rwx, 6 rw-, 1 --x
 
+[![octalPermissions.png](https://s28.postimg.org/yfdop2hrx/octal_Permissions.png)](https://postimg.org/image/gpc04146x/)
+
 ###Access Control Lists
 
 getfacl file|directory
@@ -702,6 +704,8 @@ getfacl file|directory
 
     sudo setfacl -x u:vagrant /home/sloan/chownfile
     #remove access to file
+
+#Pluggable Authentication Modules
 
 
 
