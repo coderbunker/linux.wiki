@@ -705,7 +705,35 @@ getfacl file|directory
     sudo setfacl -x u:vagrant /home/sloan/chownfile
     #remove access to file
 
-#Pluggable Authentication Modules
+#Backup and Recovery Methods
+
+### cpio
+
+### tar
+
+[![Screen Shot 2017-02-11 at 4.19.51 PM.png](https://s30.postimg.org/lf2v1vv0x/Screen_Shot_2017_02_11_at_4_19_51_PM.png)](https://postimg.org/image/pbg6xvg0d/)
+
+-Compress a directory or file:
+
+    tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
+
+-Extract: (-x instead of -c)
+
+    tar -xzvf archive.tar.gz
+
+-List contents of a tar archive
+
+    tar -tf archive.tar.gz    
+
+-Extract a tar residing in one directory to another directory
+
+    tar -xC ~/restore -f backup/backup.tar.gz
+
+###rsync
+
+    rsync [options] source destination
+
+
 
 
 
