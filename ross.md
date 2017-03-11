@@ -734,7 +734,29 @@ getfacl file|directory
     rsync [options] source destination
 
 
+#Networking
 
+## ip
+
+    ip [options] object {command | help}
+    
+Commands depend on what kind of object is selected*
+
+### Objects
+
+address - ip address
+
+link - network devices
+
+maaddress - multicast address
+
+monitor - watch for netlink messages
+
+route - routing table entry
+
+rule - rule in the routing policy databse
+
+tunnel - tunnel over IP
 
 
 
