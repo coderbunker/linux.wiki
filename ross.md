@@ -65,6 +65,8 @@ initctl - similar (see http://upstart.ubuntu.com/cookbook)
 
 ## systemd/upstart:
 
+[![systemctlCheat.png](https://s19.postimg.org/dsd68q8mb/systemctl_Cheat.png)](https://postimg.org/image/7rfhbnlzz/)
+
 add a fake_service that runs on system start up
 
     nano fake_service /etc/init.d/fake_service
